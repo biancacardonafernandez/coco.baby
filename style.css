@@ -1,0 +1,982 @@
+/* =========================================
+   VARIABLES
+========================================= */
+
+:root {
+
+    --pink: #f49aaa;
+    --pink-dark: #df7188;
+    --pink-soft: #fff0f4;
+
+    --blue: #91cde1;
+    --blue-dark: #5ca9c5;
+    --blue-soft: #eef9fd;
+
+    --lavender: #d9c9ed;
+    --lavender-soft: #f7f1fc;
+
+    --sky: #b8e2ef;
+
+    --ink: #3d3b42;
+    --muted: #817d86;
+
+    --white: #ffffff;
+
+    --page: #fffafc;
+
+    --shadow:
+        0 12px 35px rgba(104, 89, 105, 0.10);
+
+    --radius: 22px;
+
+}
+
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+
+    box-sizing: border-box;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    background:
+
+        radial-gradient(
+            circle at 10% 8%,
+            rgba(244, 154, 170, 0.16),
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 92% 18%,
+            rgba(145, 205, 225, 0.18),
+            transparent 25%
+        ),
+
+        var(--page);
+
+    color: var(--ink);
+
+    font-family: "Nunito", sans-serif;
+
+}
+
+
+a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+
+
+/* =========================================
+   CONTENEDOR PRINCIPAL
+========================================= */
+
+.page {
+
+    width: min(100%, 650px);
+
+    margin: 0 auto;
+
+    padding: 35px 22px 28px;
+
+}
+
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+
+    position: relative;
+
+    text-align: center;
+
+    padding: 10px 0 25px;
+
+}
+
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo-wrap {
+
+    width: 145px;
+
+    height: 145px;
+
+    margin: 0 auto 14px;
+
+    display: grid;
+
+    place-items: center;
+
+    background: var(--white);
+
+    border-radius: 50%;
+
+    box-shadow: var(--shadow);
+
+    border: 7px solid rgba(255, 255, 255, 0.92);
+
+    overflow: hidden;
+
+}
+
+
+.logo-wrap img {
+
+    width: 112%;
+
+    height: 112%;
+
+    object-fit: contain;
+
+}
+
+
+
+/* =========================================
+   TEXTO PEQUEÑO
+========================================= */
+
+.eyebrow {
+
+    color: var(--pink-dark);
+
+    font-size: 0.70rem;
+
+    font-weight: 800;
+
+    letter-spacing: 0.14em;
+
+    text-transform: uppercase;
+
+}
+
+
+
+/* =========================================
+   TÍTULO
+========================================= */
+
+.hero h1 {
+
+    margin-top: 2px;
+
+    font-family: "Baloo 2", cursive;
+
+    font-size: clamp(
+        2.4rem,
+        10vw,
+        3.35rem
+    );
+
+    line-height: 1;
+
+    color: #414047;
+
+}
+
+
+
+/* =========================================
+   DESCRIPCIÓN
+========================================= */
+
+.intro {
+
+    max-width: 450px;
+
+    margin: 8px auto 16px;
+
+    color: var(--muted);
+
+    font-size: 0.98rem;
+
+    line-height: 1.45;
+
+}
+
+
+
+/* =========================================
+   REDES SOCIALES
+========================================= */
+
+.socials {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 13px;
+
+}
+
+
+.socials a {
+
+    width: 44px;
+
+    height: 44px;
+
+    display: grid;
+
+    place-items: center;
+
+    background: var(--white);
+
+    border:
+        1px solid
+        rgba(61, 59, 66, 0.07);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 7px 18px
+        rgba(80, 70, 80, 0.08);
+
+    transition:
+        transform 0.22s ease,
+        box-shadow 0.22s ease;
+
+}
+
+
+.socials a:hover {
+
+    transform:
+        translateY(-4px)
+        scale(1.05);
+
+    box-shadow:
+        0 12px 25px
+        rgba(80, 70, 80, 0.13);
+
+}
+
+
+
+/* COLORES ICONOS */
+
+.socials a:nth-child(1) {
+
+    color: #d97991;
+
+}
+
+
+.socials a:nth-child(2) {
+
+    color: #4d91aa;
+
+}
+
+
+.socials a:nth-child(3) {
+
+    color: #62b8cf;
+
+}
+
+
+.socials i {
+
+    font-size: 1.35rem;
+
+}
+
+
+
+/* =========================================
+   DECORACIONES
+========================================= */
+
+.decor {
+
+    position: absolute;
+
+    pointer-events: none;
+
+    font-family: "Baloo 2", cursive;
+
+    font-weight: 700;
+
+}
+
+
+.decor-one {
+
+    top: 35px;
+
+    left: 6%;
+
+    color: var(--pink);
+
+    font-size: 1.3rem;
+
+    transform: rotate(-15deg);
+
+}
+
+
+.decor-two {
+
+    top: 130px;
+
+    right: 4%;
+
+    color: var(--blue);
+
+    font-size: 1.4rem;
+
+}
+
+
+.decor-three {
+
+    bottom: 30px;
+
+    left: 14%;
+
+    color: var(--blue);
+
+    font-size: 0.9rem;
+
+}
+
+
+
+/* =========================================
+   CONTENEDOR DE LINKS
+========================================= */
+
+.links {
+
+    display: grid;
+
+    gap: 13px;
+
+    margin-top: 10px;
+
+}
+
+
+
+/* =========================================
+   TARJETAS
+========================================= */
+
+.link-card {
+
+    position: relative;
+
+    min-height: 78px;
+
+    display: grid;
+
+    grid-template-columns:
+        53px
+        1fr
+        28px;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding:
+        11px
+        17px
+        11px
+        13px;
+
+    background: var(--white);
+
+    border:
+        1px solid
+        rgba(61, 59, 66, 0.06);
+
+    border-radius: var(--radius);
+
+    box-shadow:
+        0 8px 25px
+        rgba(80, 70, 80, 0.08);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+    overflow: hidden;
+
+}
+
+
+
+/* =========================================
+   CÍRCULO DECORATIVO
+========================================= */
+
+.link-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 75px;
+
+    height: 75px;
+
+    border-radius: 50%;
+
+    right: -35px;
+
+    top: -32px;
+
+    opacity: 0.22;
+
+}
+
+
+.link-card.pink::before {
+
+    background: var(--pink);
+
+}
+
+
+.link-card.blue::before {
+
+    background: var(--blue);
+
+}
+
+
+.link-card.lavender::before {
+
+    background: var(--lavender);
+
+}
+
+
+.link-card.sky::before {
+
+    background: var(--sky);
+
+}
+
+
+
+/* =========================================
+   HOVER TARJETAS
+========================================= */
+
+.link-card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 13px 30px
+        rgba(80, 70, 80, 0.12);
+
+}
+
+
+
+/* =========================================
+   ICONOS DE TARJETAS
+========================================= */
+
+.icon {
+
+    width: 53px;
+
+    height: 53px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 17px;
+
+    font-size: 1.35rem;
+
+}
+
+
+.icon i {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.pink .icon {
+
+    background: var(--pink-soft);
+
+    color: var(--pink-dark);
+
+}
+
+
+.blue .icon {
+
+    background: var(--blue-soft);
+
+    color: var(--blue-dark);
+
+}
+
+
+.lavender .icon {
+
+    background: var(--lavender-soft);
+
+    color: #9b7fbc;
+
+}
+
+
+.sky .icon {
+
+    background: #f0fbfe;
+
+    color: #62a9bf;
+
+}
+
+
+
+/* =========================================
+   TEXTO TARJETAS
+========================================= */
+
+.card-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+}
+
+
+.card-text strong {
+
+    font-size: 1.03rem;
+
+    font-weight: 800;
+
+}
+
+
+.card-text span {
+
+    margin-top: 2px;
+
+    color: var(--muted);
+
+    font-size: 0.78rem;
+
+    line-height: 1.25;
+
+}
+
+
+
+/* =========================================
+   FLECHAS
+========================================= */
+
+.arrow {
+
+    justify-self: end;
+
+    color: #aaa5ad;
+
+}
+
+
+.arrow i {
+
+    font-size: 0.78rem;
+
+}
+
+
+
+/* =========================================
+   UBICACIÓN
+========================================= */
+
+.location {
+
+    margin-top: 31px;
+
+}
+
+
+
+/* TÍTULO UBICACIÓN */
+
+.section-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    margin:
+        0 4px
+        13px;
+
+}
+
+
+.mini-icon {
+
+    width: 43px;
+
+    height: 43px;
+
+    display: grid;
+
+    place-items: center;
+
+    border-radius: 15px;
+
+    background: var(--pink-soft);
+
+    color: var(--pink-dark);
+
+    font-size: 1.1rem;
+
+}
+
+
+.section-heading h2 {
+
+    font-family: "Baloo 2", cursive;
+
+    font-size: 1.65rem;
+
+    line-height: 1;
+
+    margin-top: 1px;
+
+}
+
+
+
+/* =========================================
+   MAPA
+========================================= */
+
+.map-card {
+
+    width: 100%;
+
+    height: 285px;
+
+    overflow: hidden;
+
+    border-radius: 25px;
+
+    border:
+        6px solid
+        var(--white);
+
+    box-shadow: var(--shadow);
+
+    background: #eee;
+
+}
+
+
+.map-card iframe {
+
+    width: 100%;
+
+    height: 100%;
+
+    border: 0;
+
+    display: block;
+
+}
+
+
+
+/* =========================================
+   BOTÓN UBICACIÓN
+========================================= */
+
+.directions {
+
+    display: grid;
+
+    grid-template-columns:
+        30px
+        1fr
+        25px;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 12px;
+
+    padding: 15px 17px;
+
+    background: var(--white);
+
+    border:
+        1px solid
+        rgba(61, 59, 66, 0.06);
+
+    border-radius: 17px;
+
+    box-shadow:
+        0 7px 20px
+        rgba(80, 70, 80, 0.07);
+
+    font-size: 0.9rem;
+
+    font-weight: 800;
+
+    transition: 0.2s ease;
+
+}
+
+
+.directions:hover {
+
+    transform: translateY(-2px);
+
+}
+
+
+.direction-icon {
+
+    color: var(--pink-dark);
+
+    font-size: 1.15rem;
+
+}
+
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 35px 0 8px;
+
+    color: var(--muted);
+
+}
+
+
+.footer-logo {
+
+    width: 58px;
+
+    height: 58px;
+
+    object-fit: contain;
+
+    margin-bottom: 4px;
+
+}
+
+
+footer p {
+
+    font-family: "Baloo 2", cursive;
+
+    font-size: 0.95rem;
+
+    color: var(--pink-dark);
+
+    font-weight: 700;
+
+}
+
+
+footer small {
+
+    font-size: 0.68rem;
+
+    opacity: 0.7;
+
+}
+
+
+
+/* =========================================
+   RESPONSIVE CELULAR
+========================================= */
+
+@media (max-width: 480px) {
+
+
+    .page {
+
+        padding:
+            24px
+            15px
+            22px;
+
+    }
+
+
+    .logo-wrap {
+
+        width: 128px;
+
+        height: 128px;
+
+    }
+
+
+    .hero {
+
+        padding-bottom: 20px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 2.65rem;
+
+    }
+
+
+    .intro {
+
+        font-size: 0.91rem;
+
+    }
+
+
+    .link-card {
+
+        min-height: 72px;
+
+        grid-template-columns:
+            48px
+            1fr
+            24px;
+
+        gap: 11px;
+
+        padding:
+            10px
+            13px
+            10px
+            11px;
+
+    }
+
+
+    .icon {
+
+        width: 48px;
+
+        height: 48px;
+
+        border-radius: 15px;
+
+    }
+
+
+    .card-text strong {
+
+        font-size: 0.96rem;
+
+    }
+
+
+    .card-text span {
+
+        font-size: 0.72rem;
+
+    }
+
+
+    .map-card {
+
+        height: 245px;
+
+    }
+
+
+    .decor-one {
+
+        left: 1%;
+
+    }
+
+
+    .decor-two {
+
+        right: 0;
+
+    }
+
+}
+
+
+
+/* =========================================
+   PANTALLAS GRANDES
+========================================= */
+
+@media (min-width: 700px) {
+
+    .page {
+
+        padding-top: 48px;
+
+    }
+
+}
